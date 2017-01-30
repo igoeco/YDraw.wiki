@@ -1,3 +1,8 @@
 Welcome to the YDraw wiki!
 
-I want to see if I can use this wiki to get user feedback on the use of YDraw and feature requests 
+I want to do the following:
+* Announce any new features added
+* Get user feedback on the use of YDraw
+* Get feature requests from users 
+
+Y
