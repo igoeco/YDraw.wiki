@@ -1,6 +1,6 @@
 Welcome to the YDraw wiki!
 
-I want to do the following:
+This wiki serves the following purpose:
 * Announce any new features added
 * Get user feedback on the use of YDraw
 * Get feature requests from users 
